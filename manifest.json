@@ -1,0 +1,34 @@
+{
+    "manifest_version": 3,
+    "name": "ChatGPT SSN Detector",
+    "version": "1.0.0",
+    "description": "Detect SSN in ChatGPT messages and warn before sending.",
+    "permissions": [
+        "storage",
+        "tabs"
+    ],
+    "host_permissions": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://chat.openai.com/*",
+                "https://chatgpt.com/*"
+            ],
+            "js": [
+                "contentScript.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "ChatGPT SSN Detector"
+    }
+}
