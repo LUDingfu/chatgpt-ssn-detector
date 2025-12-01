@@ -1,0 +1,26 @@
+{
+  "name": "social-graph-service",
+  "version": "1.0.0",
+  "description": "Stage 1 social network core service with users, posts, follows, likes, and comments.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "NODE_ENV=development node src/server.js",
+    "test": "node -e \"console.log('No automated tests yet')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LUDingfu/chatgpt-ssn-detector.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LUDingfu/chatgpt-ssn-detector/issues"
+  },
+  "homepage": "https://github.com/LUDingfu/chatgpt-ssn-detector#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "express": "^5.1.0"
+  }
+}
